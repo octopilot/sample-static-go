@@ -28,7 +28,7 @@ Or with Skaffold: `skaffold build`. For CI, use `op build-push --repo <registry>
 
 ## Run
 
-**With op (preconfigured in op-run.yaml; local dev only):**
+**With op (preconfigured in .run.yaml; local dev only):**
 
 ```bash
 op run context list   # list contexts
